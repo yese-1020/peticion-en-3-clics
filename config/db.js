@@ -3,6 +3,7 @@ const dotenv = require("dotenv");
 
 dotenv.config();
 
+
 const dbPath = process.env.DB_PATH || "./database.sqlite";
 
 const db = new sqlite3.Database(dbPath, (err) => {

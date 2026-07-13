@@ -8,6 +8,7 @@ const apoyosRoutes = require("./routes/apoyos.routes");
 const pdfRoutes = require("./routes/pdf.routes");
 
 dotenv.config();
+require("./config/db");
 
 const app = express();
 const PORT = process.env.PORT || 3000;
