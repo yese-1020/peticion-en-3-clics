@@ -1,0 +1,8 @@
+Pregunta 7
+
+1. Un ciudadano crea una causa comunitaria.
+2. La causa se guarda en la base de datos SQLite.
+3. Otros ciudadanos registran su apoyo a la causa.
+4. El sistema cuenta y muestra el total de apoyos registrados.
+5. El sistema genera un documento PDF con la información de la causa y sus apoyos.
+6. El PDF puede descargarse para revisar la información organizada.

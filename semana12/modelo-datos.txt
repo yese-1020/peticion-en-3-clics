@@ -1,0 +1,19 @@
+Pregunta 8
+
+Modelo de datos
+
+Entidad: Causa
+- id
+- titulo
+- descripcion
+- fecha
+
+Sirve para almacenar la información de cada causa comunitaria.
+
+Entidad: Apoyo
+- id
+- causa_id
+- nombre
+- fecha
+
+Sirve para registrar los apoyos asociados a una causa.

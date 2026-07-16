@@ -1,0 +1,3 @@
+Evento: nueva causa comunitaria
+Mensaje: Nuevo apoyo registrado en una causa comunitaria. revisar la plataforma para seguimiento 
+Información que no debe enviarse: datos personales 

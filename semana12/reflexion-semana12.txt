@@ -1,0 +1,12 @@
+Pregunta 10
+
+Durante este curso aprendí que la tecnología
+ puede facilitar la participación ciudadana y la organización comunitaria.
+  Comprendí cómo desarrollar una aplicación con Node.js, Express y SQLite
+   para registrar causas y apoyos. También aprendí a generar documentos
+    PDF con PDFKit para organizar la información de manera clara. Con n8n 
+    y Telegram entendí cómo automatizar notificaciones de forma sencilla. 
+    Además, reforcé la importancia de proteger la privacidad evitando compartir datos
+     personales innecesarios. Aprendí que una plataforma debe informar y organizar, sin reemplazar
+      los procesos legales. Este curso me permitió integrar programación y participación ciudadana en un mismo proyecto.
+       Considero que estos conocimientos pueden contribuir al desarrollo de soluciones tecnológicas con impacto social.
