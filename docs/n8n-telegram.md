@@ -18,8 +18,9 @@ Variable:
 
 ```env
 N8N_WEBHOOK_APOYO=
-```
-## payload enviado al n8n
+````
+
+## Payload enviado a n8n
 
 ```json
 {
@@ -29,4 +30,25 @@ N8N_WEBHOOK_APOYO=
   "datosPersonales": false
 }
 ```
+
+## Mensaje Telegram permitido
+
+Nuevo apoyo registrado en una causa comunitaria.
+Revisar la plataforma para seguimiento.
+No se envían datos personales por este canal.
+
+## No enviar por Telegram
+
+* Nombre de quien apoya.
+* Comentario.
+* Cédula.
+* Teléfono.
+* Dirección.
+* PDF.
+* Listado de apoyos.
+* Datos sensibles.
+
+## Regla
+
+Telegram informa, pero no expone.
 
